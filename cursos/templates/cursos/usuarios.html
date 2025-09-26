@@ -1,0 +1,15 @@
+
+{% extends 'cursos/base.html' %}
+{% block content %}
+<h2>Lista de Usuarios</h2>
+<a href="/usuarios/nuevo/" class="btn btn-primary mb-3">Agregar Usuario</a>
+<ul class="list-group">
+    {% for usuario in usuarios %}
+    <li class="list-group-item">
+        <strong>{{ usuario.nombre }}</strong> - {{ usuario.correo }} (Curso: {{ usuario.curso_inscrito }})
+    </li>
+    {% empty %}
+    <li class="list-group-item">No hay usuarios registrados.</li>
+    {% endfor %}
+</ul>
+{% endblock %}

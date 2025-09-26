@@ -1,0 +1,58 @@
+{% extends 'cursos/base.html' %}
+{% load static %}
+
+{% block content %}
+<style>
+    .curso-img {
+        height: 200px;
+        object-fit: cover;
+        width: 100%;
+    }
+</style>
+
+<div class="text-center mb-5">
+    <h1>Bienvenido a la Plataforma de Cursos</h1>
+    <p>Explora los cursos disponibles y aprende nuevas habilidades.</p>
+</div>
+
+<div class="row justify-content-center">
+    <!-- Curso HTML -->
+    <div class="col-md-3 mb-4">
+        <div class="card h-100 shadow-sm">
+            <img src="{% static 'imagenes/html.png' %}" class="card-img-top curso-img" alt="Curso de HTML">
+            <div class="card-body text-center">
+                <h5 class="card-title">Curso de HTML</h5>
+                <p class="card-text">
+                    Aprende a estructurar páginas web con HTML. Conocerás etiquetas, enlaces, imágenes, formularios y buenas prácticas.
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Curso Python -->
+    <div class="col-md-3 mb-4">
+        <div class="card h-100 shadow-sm">
+            <img src="{% static 'imagenes/python.png' %}" class="card-img-top curso-img" alt="Curso de Python">
+            <div class="card-body text-center">
+                <h5 class="card-title">Curso de Python</h5>
+                <p class="card-text">
+                    Domina Python, desde sintaxis básica, estructuras de datos y funciones, hasta programación orientada a objetos.
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Curso Django -->
+    <div class="col-md-3 mb-4">
+        <div class="card h-100 shadow-sm">
+            <img src="{% static 'imagenes/django.png' %}" class="card-img-top curso-img" alt="Curso de Django">
+            <div class="card-body text-center">
+                <h5 class="card-title">Curso de Django</h5>
+                <p class="card-text">
+                    Aprende a crear aplicaciones web completas usando Django. Conocerás modelos, vistas, templates y rutas.
+                </p>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

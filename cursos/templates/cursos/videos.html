@@ -1,0 +1,16 @@
+
+{% extends 'cursos/base.html' %}
+{% block content %}
+<h2>Lista de Videos</h2>
+<a href="/videos/nuevo/" class="btn btn-primary mb-3">Agregar Video</a>
+<ul class="list-group">
+    {% for video in videos %}
+    <li class="list-group-item">
+        <strong>{{ video.titulo }}</strong> - {{ video.descripcion }}<br>
+        <a href="{{ video.url }}" target="_blank">Ver video</a>
+    </li>
+    {% empty %}
+    <li class="list-group-item">No hay videos disponibles.</li>
+    {% endfor %}
+</ul>
+{% endblock %}
